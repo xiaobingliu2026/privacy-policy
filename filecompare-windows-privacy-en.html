@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Privacy Policy - File Compare Tool (Windows)</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+  background: #f5f5f7;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  min-height: 100vh;
+  padding: 28px 24px 60px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+.update-date {
+  text-align: center;
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 28px;
+}
+h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #eee;
+}
+p { margin-bottom: 12px; text-align: justify; }
+ul {
+  margin: 8px 0 16px 20px;
+  list-style: disc;
+}
+li { margin-bottom: 6px; }
+code {
+  background: #f2f3f5;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+}
+.highlight-box {
+  background: #f0f7ff;
+  border-left: 4px solid #1976d2;
+  padding: 14px 16px;
+  border-radius: 6px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.highlight-box strong { color: #1976d2; }
+.contact-block {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 20px;
+  text-align: center;
+  border: 1px solid #eee;
+}
+.contact-block p { margin-bottom: 4px; text-align: center; }
+.contact-block a { color: #1976d2; text-decoration: none; }
+.contact-block a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Privacy Policy</h1>
+  <p class="update-date">Last updated: December 23, 2026</p>
+
+  <p>File Compare Tool for Windows (DifCompare, the "App") respects your privacy. This Privacy Policy explains how the App handles your information. Please read it carefully.</p>
+
+  <div class="highlight-box">
+    <strong>Core Principle:</strong> All file comparison, document parsing, and image text recognition are performed entirely on your PC. We do not collect, upload, or store any of your file contents.
+  </div>
+
+  <h2>1. Information Collection</h2>
+  <p><strong>We do not collect any personally identifiable information.</strong> Specifically:</p>
+  <ul>
+    <li>We do not collect your name, email address, phone number, location, or any other personal data.</li>
+    <li>We do not collect your file contents. All comparison operations are performed locally on your device; the core features do not require an internet connection.</li>
+    <li>We do not track device identifiers (such as the Windows Advertising ID) and do not read hardware information unrelated to software licensing.</li>
+    <li>We do not use any analytics tools or third-party SDKs to collect usage data.</li>
+  </ul>
+
+  <h2>2. File Access</h2>
+  <ul>
+    <li>The App uses the standard Windows file and folder picker dialogs to let you choose files or folders. It only reads the contents of files you actively choose for comparison.</li>
+    <li>During folder comparison, the App only reads files inside the two folders you selected, recursively, to determine whether their contents match.</li>
+    <li>Word (.docx), Excel (.xlsx), PowerPoint (.pptx), PDF parsing, and text recognition for embedded images all run on your PC. Text recognition uses the OCR API provided by Windows (<code>Windows.Media.Ocr</code>, which requires the corresponding language pack to be installed); no third-party OCR service is bundled or called.</li>
+    <li>Once a comparison is complete, the App does not retain copies of your files. File references exist only while the App is running.</li>
+    <li>The App does not access other files on your device without your knowledge.</li>
+  </ul>
+
+  <h2>3. Network &amp; Data Transmission</h2>
+  <ul>
+    <li>The core file comparison features work completely offline and do not require a network connection.</li>
+    <li>The App uses the network only in the following cases:
+      <ul>
+        <li>Microsoft Store build: to query add-on information and membership license status through the Microsoft Store (processed by Microsoft's Store services).</li>
+        <li>When you open this Privacy Policy page from Settings, the system default browser is used to open the web page.</li>
+      </ul>
+    </li>
+    <li><strong>Your file contents are never uploaded to any server.</strong></li>
+  </ul>
+
+  <h2>4. In-App Purchases &amp; Membership</h2>
+  <p>The App offers a one-time "Premium Membership" purchase that unlocks all features. The Windows version is distributed through two channels:</p>
+  <ul>
+    <li><strong>Microsoft Store build:</strong> Purchased as a one-time durable add-on through the Microsoft Store. All payments are handled by Microsoft; your payment information (such as credit card numbers and billing addresses) is handled directly by Microsoft and is not accessible to us.</li>
+    <li><strong>Standalone build:</strong> Unlocked with an offline activation code issued by us. No online payment is made inside the App, and the code is verified locally without network access.</li>
+    <li>Membership status is stored only locally on your device: the Store build caches license status in a local file (to determine feature access, with an offline grace period of up to 30 days); the standalone build stores the activation code and activation record. None of this information is sent to our servers.</li>
+    <li>You can restore a previously purchased Store membership at any time within the App or through the Microsoft Store.</li>
+  </ul>
+
+  <h2>5. Data Storage</h2>
+  <ul>
+    <li>The App stores the following data locally, solely to provide its features, under <code>%LOCALAPPDATA%\FileCompare\</code>:
+      <ul>
+        <li><code>settings.json</code>: UI language and the last selected file paths.</li>
+        <li><code>license.json</code>: Microsoft Store license cache (membership status, check time, add-on identifier).</li>
+        <li><code>activation.json</code>: Standalone activation record (activation code, order ID, activation time). It also contains a local machine identifier hash computed as a truncated SHA-256 of the Windows MachineGuid and computer name, used only to record activation ownership; it contains no plain-text personal information and is never uploaded.</li>
+        <li><code>usage.json</code>: daily comparison counter for the free tier.</li>
+      </ul>
+    </li>
+    <li>These are ordinary local files and contain no personally identifiable information.</li>
+    <li>The App does not create accounts, maintain user databases, or use cloud storage. Deleting these files or uninstalling the App removes this local data.</li>
+  </ul>
+
+  <h2>6. Third-Party Services</h2>
+  <ul>
+    <li>The App does not use any third-party analytics services, advertising services, or social media SDKs. There are no third-party trackers of any kind within the App.</li>
+    <li>The Microsoft Store build calls Microsoft Store services (<code>Windows.Services.Store</code>) for purchases and license checks, subject to Microsoft's privacy statement.</li>
+    <li>Image text recognition uses the OCR API provided by Windows (<code>Windows.Media.Ocr</code>); recognition runs locally on your machine with no network connection. It requires the corresponding OCR language pack to be installed; if none is available, the App skips image text recognition automatically.</li>
+  </ul>
+
+  <h2>7. Children's Privacy</h2>
+  <p>The App does not knowingly collect personal information from children. Since we do not collect any information, children can use the App safely.</p>
+
+  <h2>8. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with an updated "Last updated" date. If material changes are made, we will notify you within the App.</p>
+
+  <h2>9. Contact Us</h2>
+  <p>If you have any questions or suggestions regarding this Privacy Policy, please contact us:</p>
+
+  <div class="contact-block">
+    <p><strong>Email</strong></p>
+    <p><a href="mailto:124335107@qq.com">124335107@qq.com</a></p>
+  </div>
+
+  <p style="text-align: center; color: #999; font-size: 13px; margin-top: 40px;">
+    File Compare Tool for Windows v1.0 &mdash; 2026
+  </p>
+</div>
+</body>
+</html>
